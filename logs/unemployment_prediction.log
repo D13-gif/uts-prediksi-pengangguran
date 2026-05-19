@@ -1,0 +1,1789 @@
+2026-05-19 04:32:52,692 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 04:32:56,401 ERROR: Error loading models: No module named 'numpy._core' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:58]
+2026-05-19 04:35:30,903 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 04:35:32,017 ERROR: Error loading models: No module named 'numpy._core' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:58]
+2026-05-19 04:38:06,287 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 04:38:07,567 ERROR: Error loading models: No module named 'numpy._core' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:58]
+2026-05-19 04:40:56,997 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 04:40:58,139 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 04:40:58,474 ERROR: Error loading models: No module named 'numpy._core' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:58]
+2026-05-19 04:42:16,069 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 04:42:17,132 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 04:42:17,282 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:42:22,221 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:42:22,444 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:42:22,454 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:42:22,603 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:42:22,620 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 04:42:22,620 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 04:46:45,320 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 04:46:46,321 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 04:46:46,477 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:46:51,471 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:46:51,688 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:46:51,705 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:46:51,838 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:46:51,854 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 04:46:51,854 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 04:49:43,302 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 04:49:44,426 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 04:49:44,596 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:49:49,695 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:49:49,990 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:49:50,006 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:49:50,140 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:49:50,162 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 04:49:50,162 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 04:52:18,621 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 04:52:19,693 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 04:52:19,828 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:52:24,811 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:52:25,015 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:52:25,032 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:52:25,148 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:52:25,165 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 04:52:25,165 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 04:52:25,491 ERROR: Error predicting with model rnn: in user code:
+
+    File "C:\Users\adivi\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras\src\engine\training.py", line 2341, in predict_function  *
+        return step_function(self, iterator)
+    File "C:\Users\adivi\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras\src\engine\training.py", line 2327, in step_function  **
+        outputs = model.distribute_strategy.run(run_step, args=(data,))
+    File "C:\Users\adivi\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras\src\engine\training.py", line 2315, in run_step  **
+        outputs = model.predict_step(data)
+    File "C:\Users\adivi\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras\src\engine\training.py", line 2283, in predict_step
+        return self(x, training=False)
+    File "C:\Users\adivi\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras\src\utils\traceback_utils.py", line 70, in error_handler
+        raise e.with_traceback(filtered_tb) from None
+    File "C:\Users\adivi\AppData\Local\Programs\Python\Python311\Lib\site-packages\keras\src\engine\input_spec.py", line 298, in assert_input_compatibility
+        raise ValueError(
+
+    ValueError: Input 0 of layer "sequential_1" is incompatible with the layer: expected shape=(None, 1, 7), found shape=(None, 7)
+ [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:88]
+2026-05-19 04:52:25,631 ERROR: Error predicting with model kmeans: Buffer dtype mismatch, expected 'const float' but got 'double' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:88]
+2026-05-19 04:54:17,644 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 04:54:18,894 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 04:54:19,096 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:54:24,263 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:54:24,492 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:54:24,508 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:54:24,630 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:54:24,647 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 04:54:24,647 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 04:54:25,329 ERROR: Error predicting with model kmeans: Buffer dtype mismatch, expected 'const float' but got 'double' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:97]
+2026-05-19 04:54:25,329 INFO: Prediction made: 653.46% unemployment [in D:\tugas kuliah\uts-prediksi-pengangguran\app\api\routes.py:148]
+2026-05-19 04:58:31,512 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 04:58:32,565 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 04:58:32,724 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:58:38,291 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:58:38,505 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:58:38,521 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:58:38,641 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 04:58:38,658 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 04:58:38,663 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 04:58:39,362 ERROR: Error predicting with model kmeans: Buffer dtype mismatch, expected 'const float' but got 'double' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:104]
+2026-05-19 04:58:39,363 INFO: Prediction made: 1202.47% unemployment [in D:\tugas kuliah\uts-prediksi-pengangguran\app\api\routes.py:149]
+2026-05-19 05:00:19,878 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 05:00:20,894 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:00:21,040 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:00:26,712 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:00:26,910 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:00:26,927 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:00:27,055 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:00:27,072 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:00:27,072 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 05:00:27,761 INFO: Prediction made: 1202.47% unemployment [in D:\tugas kuliah\uts-prediksi-pengangguran\app\api\routes.py:149]
+2026-05-19 05:24:45,859 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 05:24:49,426 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:24:49,976 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:24:50,714 ERROR: Error loading models: DLL load failed while importing _pywrap_tf2: The specified module could not be found. [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:58]
+2026-05-19 05:27:52,598 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 05:27:53,883 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:27:54,069 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:28:01,765 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:28:02,004 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:28:02,021 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:28:02,539 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:28:02,556 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:28:02,556 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 05:31:28,118 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 05:31:29,481 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:31:29,704 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:31:37,239 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:31:37,498 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:31:37,531 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:31:37,832 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:31:37,869 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:31:37,869 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 05:31:38,209 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2026-05-19 05:35:10,800 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 05:35:12,362 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:35:12,607 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:35:21,648 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:35:21,890 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:35:21,908 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:35:22,098 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:35:22,124 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:35:22,124 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 05:37:50,668 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 05:37:51,960 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:37:52,150 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:37:59,285 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:37:59,628 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:37:59,644 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:37:59,850 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:37:59,871 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:37:59,871 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 05:38:02,490 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 05:38:03,728 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:38:03,901 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:38:10,471 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:38:10,686 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:38:10,696 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:38:10,851 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:38:10,867 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:38:10,867 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 05:38:11,011 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2026-05-19 05:39:19,010 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:67]
+2026-05-19 05:39:20,295 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:39:20,483 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:39:27,965 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:39:28,240 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:39:28,255 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:39:28,449 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:39:28,465 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:39:28,465 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:79]
+2026-05-19 05:39:35,423 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2026-05-19 05:41:31,144 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:72]
+2026-05-19 05:41:32,457 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:41:32,660 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:41:40,072 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:41:40,325 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:41:40,341 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:41:40,514 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:41:40,531 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:41:40,531 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:84]
+2026-05-19 05:44:15,527 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:72]
+2026-05-19 05:44:16,743 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:44:16,925 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:44:23,638 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:44:23,832 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:44:23,850 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:44:24,008 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:44:24,019 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:44:24,019 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:84]
+2026-05-19 05:44:24,067 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2026-05-19 05:46:51,073 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:80]
+2026-05-19 05:46:52,368 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:46:52,545 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:47:00,295 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:47:00,550 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:47:00,567 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:47:00,738 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:47:00,759 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:47:00,759 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:92]
+2026-05-19 05:49:12,447 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:80]
+2026-05-19 05:49:13,720 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:49:13,908 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:49:20,484 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:49:20,681 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:49:20,697 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:49:20,856 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:49:20,872 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:49:20,872 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:92]
+2026-05-19 05:49:21,088 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: base.html
+2026-05-19 05:51:14,832 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:80]
+2026-05-19 05:51:16,196 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 05:51:16,380 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:51:23,267 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:51:23,497 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:51:23,506 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:51:23,669 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 05:51:23,685 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 05:51:23,685 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:92]
+2026-05-19 06:07:18,563 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 06:07:19,825 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 06:07:20,003 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:04:19,493 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 10:04:20,881 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 10:04:21,085 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:04:28,633 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:04:28,926 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:04:28,961 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:04:29,202 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:04:29,227 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 10:04:29,227 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:87]
+2026-05-19 10:04:41,185 ERROR: Exception on /predict [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 108, in predict_page
+    return render_template('predict.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: predict.html
+2026-05-19 10:04:42,323 ERROR: Exception on /predict [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 108, in predict_page
+    return render_template('predict.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: predict.html
+2026-05-19 10:04:43,288 ERROR: Exception on /predict [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 108, in predict_page
+    return render_template('predict.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: predict.html
+2026-05-19 10:04:46,383 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2026-05-19 10:05:25,700 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2026-05-19 10:28:29,497 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 10:28:32,400 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 10:28:32,905 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:28:32,907 ERROR: Error loading models: No module named 'keras' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:58]
+2026-05-19 10:34:25,290 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 10:34:27,044 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 10:34:27,213 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:34:27,215 ERROR: Error loading models: No module named 'keras' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:58]
+2026-05-19 10:37:51,280 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 10:37:53,146 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 10:37:53,362 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:37:53,364 ERROR: Error loading models: No module named 'keras' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:58]
+2026-05-19 10:46:53,655 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 10:46:56,044 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 10:46:56,193 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:68]
+2026-05-19 10:46:56,392 ERROR: Error loading models: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:73]
+2026-05-19 10:47:38,769 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 10:47:40,380 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 10:47:40,531 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:68]
+2026-05-19 10:47:40,567 ERROR: Error loading models: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:73]
+2026-05-19 10:55:37,154 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 10:55:38,529 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 10:55:38,843 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:68]
+2026-05-19 10:55:38,943 ERROR: Error loading models: Unable to synchronously open file (file signature not found) [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:73]
+2026-05-19 10:57:28,130 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 10:57:29,223 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 10:57:29,380 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:57:36,787 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:57:37,075 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:57:37,109 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:57:37,379 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 10:57:37,404 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 10:57:37,404 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:87]
+2026-05-19 11:02:05,682 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 11:02:07,248 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 11:02:07,400 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 11:02:07,431 ERROR: Error loading models: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:58]
+2026-05-19 11:10:37,667 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 11:10:40,082 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:35]
+2026-05-19 11:10:40,271 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:53]
+2026-05-19 11:10:40,309 ERROR: Error loading models: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:58]
+2026-05-19 11:17:57,659 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:75]
+2026-05-19 11:17:59,063 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 11:17:59,425 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:68]
+2026-05-19 11:17:59,576 ERROR: Error loading models: Unable to synchronously open file (file signature not found) [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:73]
+2026-05-19 11:25:24,131 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:74]
+2026-05-19 11:25:27,030 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 11:25:27,275 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 11:25:27,320 WARNING: Failed to load ann with joblib: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:67]
+2026-05-19 11:25:27,320 ERROR: Failed to load ann with joblib and TensorFlow not available or error not Keras-related: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:76]
+2026-05-19 11:25:27,321 WARNING: Model 'ann' could not be loaded and will be skipped. [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:81]
+2026-05-19 11:25:27,343 WARNING: Failed to load rnn with joblib: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:67]
+2026-05-19 11:25:27,343 ERROR: Failed to load rnn with joblib and TensorFlow not available or error not Keras-related: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:76]
+2026-05-19 11:25:27,346 WARNING: Model 'rnn' could not be loaded and will be skipped. [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:81]
+2026-05-19 11:25:27,387 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 11:25:27,887 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 11:25:27,953 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 11:25:27,954 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:86]
+2026-05-19 11:27:18,334 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:74]
+2026-05-19 11:27:20,767 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 11:27:21,019 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 11:27:21,061 WARNING: Failed to load ann with joblib: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:67]
+2026-05-19 11:27:21,061 ERROR: Failed to load ann with joblib and TensorFlow not available or error not Keras-related: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:76]
+2026-05-19 11:27:21,062 WARNING: Model 'ann' could not be loaded and will be skipped. [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:81]
+2026-05-19 11:27:21,082 WARNING: Failed to load rnn with joblib: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:67]
+2026-05-19 11:27:21,083 ERROR: Failed to load rnn with joblib and TensorFlow not available or error not Keras-related: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:76]
+2026-05-19 11:27:21,084 WARNING: Model 'rnn' could not be loaded and will be skipped. [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:81]
+2026-05-19 11:27:21,103 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 11:27:21,283 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 11:27:21,308 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 11:27:21,308 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:86]
+2026-05-19 11:27:26,831 ERROR: Unexpected error in prediction endpoint: 'PredictionInput' object has no attribute 'tpt_februari' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\api\routes.py:153]
+2026-05-19 11:27:27,503 ERROR: Exception on / [GET] [in C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py:875]
+Traceback (most recent call last):
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 29, in top-level template code
+    {% include "components/navbar.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\navbar.html", line 3, in top-level template code
+    <a class="navbar-brand navbar-brand-premium" href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 11:27:27,573 ERROR: Exception on /dashboard [GET] [in C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py:875]
+Traceback (most recent call last):
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 92, in dashboard
+    return render_template(
+        'dashboard.html',
+    ...<8 lines>...
+        backprop_pred=predictions.get('backpropagation', [])
+    )
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\dashboard.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 29, in top-level template code
+    {% include "components/navbar.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\navbar.html", line 3, in top-level template code
+    <a class="navbar-brand navbar-brand-premium" href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 11:27:27,603 ERROR: Exception on /predict [GET] [in C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py:875]
+Traceback (most recent call last):
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 108, in predict_page
+    return render_template('predict.html')
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\predict.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 29, in top-level template code
+    {% include "components/navbar.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\navbar.html", line 3, in top-level template code
+    <a class="navbar-brand navbar-brand-premium" href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 11:29:06,323 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:74]
+2026-05-19 11:29:08,467 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 11:29:08,824 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 11:29:08,865 WARNING: Failed to load ann with joblib: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:67]
+2026-05-19 11:29:08,867 ERROR: Failed to load ann with joblib and TensorFlow not available or error not Keras-related: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:76]
+2026-05-19 11:29:08,868 WARNING: Model 'ann' could not be loaded and will be skipped. [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:81]
+2026-05-19 11:29:08,884 WARNING: Failed to load rnn with joblib: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:67]
+2026-05-19 11:29:08,885 ERROR: Failed to load rnn with joblib and TensorFlow not available or error not Keras-related: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:76]
+2026-05-19 11:29:08,886 WARNING: Model 'rnn' could not be loaded and will be skipped. [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:81]
+2026-05-19 11:29:08,900 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 11:29:09,055 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 11:29:09,074 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 11:29:09,075 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:86]
+2026-05-19 11:29:18,001 ERROR: Exception on / [GET] [in C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py:875]
+Traceback (most recent call last):
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 29, in top-level template code
+    {% include "components/navbar.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\navbar.html", line 3, in top-level template code
+    <a class="navbar-brand navbar-brand-premium" href="{{ url_for('home') }}">
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 13:42:12,571 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:74]
+2026-05-19 13:42:15,319 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 13:42:15,577 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 13:42:15,643 WARNING: Failed to load ann with joblib: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:67]
+2026-05-19 13:42:15,644 ERROR: Failed to load ann with joblib and TensorFlow not available or error not Keras-related: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:76]
+2026-05-19 13:42:15,645 WARNING: Model 'ann' could not be loaded and will be skipped. [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:81]
+2026-05-19 13:42:15,660 WARNING: Failed to load rnn with joblib: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:67]
+2026-05-19 13:42:15,660 ERROR: Failed to load rnn with joblib and TensorFlow not available or error not Keras-related: To use Keras, you need to have `optree` installed. Install it via `pip install optree` [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:76]
+2026-05-19 13:42:15,661 WARNING: Model 'rnn' could not be loaded and will be skipped. [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:81]
+2026-05-19 13:42:15,681 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 13:42:15,921 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 13:42:15,960 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 13:42:15,961 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:86]
+2026-05-19 13:42:24,461 ERROR: Exception on / [GET] [in C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py:875]
+Traceback (most recent call last):
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1121, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\flask\app.py", line 1110, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+        endpoint,
+    ...<3 lines>...
+        force_external=_external,
+    )
+  File "C:\Users\adivi\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\werkzeug\routing\map.py", line 901, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 13:42:24,835 ERROR: Unexpected error in prediction endpoint: 'PredictionInput' object has no attribute 'tpt_februari' [in D:\tugas kuliah\uts-prediksi-pengangguran\app\api\routes.py:153]
+2026-05-19 14:21:37,159 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:74]
+2026-05-19 14:21:39,706 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 14:21:40,463 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 14:21:40,902 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 14:21:41,117 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 14:21:41,146 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 14:21:41,693 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 14:21:41,713 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 14:21:41,713 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:86]
+2026-05-19 14:22:17,132 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 14:22:23,078 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 14:45:32,402 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:74]
+2026-05-19 14:45:33,204 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 14:45:33,400 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 14:45:33,788 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 14:45:34,009 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 14:45:34,026 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 14:45:34,185 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 14:45:34,203 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 14:45:34,203 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:86]
+2026-05-19 14:45:51,658 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:00:48,513 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:74]
+2026-05-19 15:00:49,254 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 15:00:49,429 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:00:49,796 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:00:49,992 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:00:50,008 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:00:50,158 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:00:50,163 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 15:00:50,163 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:86]
+2026-05-19 15:00:56,899 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:00:57,929 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:00:58,815 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:00:58,990 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:00:59,149 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:00:59,364 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:22:53,063 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:74]
+2026-05-19 15:22:53,835 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 15:22:54,018 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:22:54,388 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:22:54,590 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:22:54,606 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:22:54,768 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:22:54,782 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 15:22:54,782 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:86]
+2026-05-19 15:23:11,121 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:23:12,819 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:23:17,174 ERROR: Exception on /predict [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 108, in predict_page
+    return render_template('predict.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\predict.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:23:17,773 ERROR: Exception on /predict [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 108, in predict_page
+    return render_template('predict.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\predict.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:23:17,949 ERROR: Exception on /predict [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 108, in predict_page
+    return render_template('predict.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\predict.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:23:18,106 ERROR: Exception on /predict [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 108, in predict_page
+    return render_template('predict.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\predict.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:23:45,211 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?
+2026-05-19 15:25:51,717 INFO: Unemployment Prediction Application startup [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:74]
+2026-05-19 15:25:54,095 INFO: Scaler loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\scaler.pkl [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:44]
+2026-05-19 15:25:54,705 INFO: Model 'linear_regression' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\linear_regression.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:25:55,103 INFO: Model 'ann' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\ann_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:25:55,292 INFO: Model 'rnn' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\rnn_lstm_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:25:55,335 INFO: Model 'backpropagation' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\backprop_model.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:25:55,907 INFO: Model 'kmeans' loaded from D:\tugas kuliah\uts-prediksi-pengangguran\models\kmeans.pkl using joblib [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\model_service.py:65]
+2026-05-19 15:25:55,934 INFO: Dataset statistics computed [in D:\tugas kuliah\uts-prediksi-pengangguran\app\services\data_service.py:102]
+2026-05-19 15:25:55,934 INFO: Services initialized successfully [in D:\tugas kuliah\uts-prediksi-pengangguran\app\__init__.py:86]
+2026-05-19 15:26:17,220 ERROR: Exception on / [GET] [in D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py:1414]
+Traceback (most recent call last):
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\routes.py", line 13, in home
+    return render_template('index.html')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 151, in render_template
+    return _render(app, template, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\templating.py", line 132, in _render
+    rv = template.render(context)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\index.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\base.html", line 35, in top-level template code
+    {% include "components/footer.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\app\web\templates\components\footer.html", line 22, in top-level template code
+    <a class="footer-link" href="{{ url_for('home') }}"><i class="fa-solid fa-house"></i> Home</a>
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1697, in url_for
+    return self.handle_url_build_error(error, endpoint, values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\flask\app.py", line 1686, in url_for
+    rv = url_adapter.build(  # type: ignore[union-attr]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\tugas kuliah\uts-prediksi-pengangguran\venv\Lib\site-packages\werkzeug\routing\map.py", line 950, in build
+    raise BuildError(endpoint, values, method, self)
+werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'home'. Did you mean 'web.home' instead?

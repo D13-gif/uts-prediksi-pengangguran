@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+{% block title %}Prediksi{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h2>📊 Prediksi Tingkat Pengangguran</h2>
+    <p>Masukkan data untuk mendapatkan prediksi dari 5 algoritma machine learning</p>
+</div>
+
+<div class="row">
+    <div class="col-lg-7">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title mb-4">📝 Formulir Input Data</h5>
+                <form id="predictionForm">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-600">TPT Februari (%)</label>
+                            <input type="number" class="form-control" name="tpt_februari" step="0.01" placeholder="0.00" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-600">TPT Agustus (%)</label>
+                            <input type="number" class="form-control" name="tpt_agustus" step="0.01" placeholder="0.00" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-600">TPAK Februari (%)</label>
+                            <input type="number" class="form-control" name="tpak_februari" step="0.01" placeholder="0.00" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-600">TPAK Agustus (%)</label>
+                            <input type="number" class="form-control" name="tpak_agustus" step="0.01" placeholder="0.00" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-600">Tahun</label>
+                            <input type="number" class="form-control" name="tahun" placeholder="2024" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-600">IPM (0-100)</label>
+                            <input type="number" class="form-control" name="ipm" step="0.01" placeholder="0.00" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small fw-600">Lama Sekolah (tahun)</label>
+                            <input type="number" class="form-control" name="lama_sekolah" step="0.01" placeholder="0.00" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 mt-4">
+                        <i class="fas fa-magic"></i> Buat Prediksi
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+        <div id="resultsContainer" style="display: none;">
+            <div class="card metric-box mb-3">
+                <div class="metric-label">Prediksi Consensus</div>
+                <div class="metric-value" id="mainPrediction">-</div>
+                <small>Rata-rata 5 algoritma ML</small>
+            </div>
+
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h6 class="card-title small">📈 Prediksi per Algoritma</h6>
+                    <div id="individualPredictions" style="font-size: 0.9rem;"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body">
+                    <h6 class="card-title small">🎯 Confidence</h6>
+                    <div id="confidenceInfo" style="font-size: 0.9rem;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="loadingMsg" style="display: none;">
+            <div class="alert alert-info" role="alert">
+                <div class="spinner-border spinner-border-sm me-2" role="status">
+                    <span class="visually-hidden">Memproses...</span>
+                </div>
+                Memproses prediksi...
+            </div>
+        </div>
+
+        <div id="errorMsg" style="display: none;">
+            <div class="alert alert-danger alert-dismissible fade show" role="alert" id="errorAlert">
+                <strong>Error!</strong> <span id="errorText"></span>
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.getElementById('predictionForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    document.getElementById('loadingMsg').style.display = 'block';
+    document.getElementById('resultsContainer').style.display = 'none';
+    document.getElementById('errorMsg').style.display = 'none';
+    
+    const formData = new FormData(e.target);
+    const data = Object.fromEntries(formData);
+    
+    // Convert to numbers
+    Object.keys(data).forEach(key => {
+        data[key] = parseFloat(data[key]);
+    });
+    
+    try {
+        const response = await fetch('/api/predict', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify(data)
+        });
+        
+        const result = await response.json();
+        
+        if (result.success) {
+            document.getElementById('mainPrediction').textContent = result.main_prediction + '%';
+            
+            let indiv = `<div class="small">
+                <div><strong>Linear Regression:</strong> ${result.linear_regression}%</div>
+                <div><strong>ANN:</strong> ${result.ann}%</div>
+                <div><strong>RNN/LSTM:</strong> ${result.rnn}%</div>
+                <div><strong>Backpropagation:</strong> ${result.backpropagation}%</div>
+                <div><strong>K-Means:</strong> ${result.kmeans || 'N/A'}</div>
+            </div>`;
+            document.getElementById('individualPredictions').innerHTML = indiv;
+            
+            const confId = document.getElementById('confidenceInfo');
+            confId.innerHTML = `
+                <div><strong>Score:</strong> ${result.confidence.toFixed(1)}%</div>
+                <div><strong>Risk Level:</strong> <span style="color: ${result.risk_color}; font-weight: bold;">${result.risk_level}</span></div>
+                <div style="font-size: 0.8rem; margin-top: 0.5rem; color: #666;">
+                    Timestamp: ${new Date(result.timestamp).toLocaleString('id-ID')}
+                </div>
+            `;
+            
+            document.getElementById('resultsContainer').style.display = 'block';
+        } else {
+            document.getElementById('errorText').textContent = result.error || 'Unknown error';
+            document.getElementById('errorMsg').style.display = 'block';
+        }
+    } catch (err) {
+        document.getElementById('errorText').textContent = err.message;
+        document.getElementById('errorMsg').style.display = 'block';
+    } finally {
+        document.getElementById('loadingMsg').style.display = 'none';
+    }
+});
+</script>
+{% endblock %}

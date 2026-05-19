@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+{% block title %}Tentang{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h2>ℹ️ Tentang Aplikasi</h2>
+    <p>Prediksi Pengangguran - UTS Praktikum Kecerdasan Buatan</p>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-lg-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-book"></i> Tentang Proyek</h5>
+                <p class="small mb-0">Aplikasi ini dikembangkan untuk memenuhi rubrik penilaian UTS Praktikum Kecerdasan Buatan sebagai demonstrasi implementasi 5 algoritma machine learning dalam sistem prediksi tingkat pengangguran Indonesia secara real-time dengan interface web yang modern dan responsif.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-target"></i> Tujuan</h5>
+                <p class="small mb-0">Memprediksi tingkat pengangguran Indonesia menggunakan data historis dan 5 algoritma machine learning yang berbeda dengan evaluasi performa komprehensif menggunakan metrik MAE, RMSE, dan R² untuk menentukan model terbaik.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-lg-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-cogs"></i> Teknologi</h5>
+                <ul class="list-unstyled small">
+                    <li><strong>Backend:</strong> Flask + Python</li>
+                    <li><strong>Frontend:</strong> Bootstrap 5, Chart.js</li>
+                    <li><strong>ML Framework:</strong> scikit-learn, TensorFlow</li>
+                    <li><strong>Data Processing:</strong> NumPy, Pandas</li>
+                    <li><strong>Deployment:</strong> Gunicorn, Render/Railway</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-brain"></i> 5 Algoritma ML</h5>
+                <ol class="mb-0 small">
+                    <li><strong>Linear Regression</strong> - Model regresi klasik berbasis least squares</li>
+                    <li><strong>ANN</strong> - Artificial Neural Network dengan 3 hidden layers</li>
+                    <li><strong>RNN/LSTM</strong> - Recurrent neural network untuk data time series</li>
+                    <li><strong>K-Means</strong> - Unsupervised clustering dengan elbow method</li>
+                    <li><strong>Backpropagation</strong> - Neural network dengan optimasi Adam</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title"><i class="fas fa-checklist"></i> Rubrik Penilaian UTS</h5>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="mb-3">
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <i class="fas fa-check text-success"></i>
+                        <span class="small"><strong>5 Algoritma ML</strong></span>
+                    </div>
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <i class="fas fa-check text-success"></i>
+                        <span class="small"><strong>Data Preprocessing</strong></span>
+                    </div>
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <i class="fas fa-check text-success"></i>
+                        <span class="small"><strong>Model Evaluation</strong></span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="mb-3">
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <i class="fas fa-check text-success"></i>
+                        <span class="small"><strong>Web Application</strong></span>
+                    </div>
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <i class="fas fa-check text-success"></i>
+                        <span class="small"><strong>Real-time Prediction</strong></span>
+                    </div>
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <i class="fas fa-check text-success"></i>
+                        <span class="small"><strong>Model Comparison</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card mt-4">
+    <div class="card-body">
+        <h5 class="card-title"><i class="fas fa-folder-tree"></i> Struktur Folder</h5>
+        <small>
+            <pre style="background: #f5f5f5; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; line-height: 1.4;">project/
+├── training/          # Scripts training 5 algoritma
+│   ├── train_linear.py
+│   ├── train_ann.py
+│   ├── train_rnn.py
+│   ├── train_kmeans.py
+│   ├── train_backpropagation.py
+│   └── train_all.py
+├── app/
+│   ├── templates/     # HTML templates (Jinja2)
+│   ├── static/        # CSS, JS, images
+│   ├── services/      # Model & data services
+│   ├── utils/         # Preprocessing & evaluation
+│   ├── app.py         # Main Flask app
+│   └── routes.py      # API & web routes
+├── models/            # Trained model files (.pkl, .h5)
+├── data/
+│   ├── raw/           # Original datasets
+│   ├── unemployment_dataset.csv
+│   └── *.npy          # Preprocessed arrays
+└── requirements.txt   # Python dependencies</pre>
+        </small>
+    </div>
+</div>
+
+<div class="alert alert-info mt-4">
+    <h6 class="alert-heading"><i class="fas fa-info-circle"></i> Informasi Lebih Lanjut</h6>
+    <p class="mb-0 small">Untuk dokumentasi lengkap, panduan instalasi, dan cara running aplikasi, silakan lihat file <strong>README.md</strong> di repository ini.</p>
+</div>
+{% endblock %}

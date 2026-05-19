@@ -1,0 +1,224 @@
+{% extends "base.html" %}
+
+{% block title %}Model Evaluation - AI Prediction Dashboard{% endblock %}
+
+{% block content %}
+<section class="section-shell pt-5">
+  <div class="container-fluid" style="max-width: 1440px;">
+    <div class="row g-4 align-items-end mb-4" data-aos="fade-up">
+      <div class="col-12 col-lg-8">
+        <span class="section-kicker mb-2">
+          <i class="fa-solid fa-flask"></i>
+          Model Evaluation
+        </span>
+        <h1 class="section-title mb-2">Evaluasi Kinerja Model AI</h1>
+        <p class="mb-0 text-muted-2" style="max-width: 840px;">
+          Halaman ini menampilkan evaluasi mendalam untuk semua model yang digunakan, termasuk metrik kunci, visualisasi residual, serta analisis performa.
+        </p>
+      </div>
+
+      <div class="col-12 col-lg-4">
+        <div class="glass-strong p-4">
+          <div class="d-flex align-items-center justify-content-between">
+            <div>
+              <p class="stat-label mb-1">Best Model</p>
+              <p class="stat-value mb-0">Linear Regression</p>
+            </div>
+            <div class="stat-icon-wrapper mb-0">
+              <i class="fa-solid fa-trophy"></i>
+            </div>
+          </div>
+          <div class="progress-bar-premium mt-3">
+            <div class="progress-fill-premium" style="width: 86%;"></div>
+          </div>
+          <p class="mt-2 mb-0 text-muted-2" style="font-size: 0.85rem;">R² Score: 0.86</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-wide mb-4">
+      {% for model_name, metrics in all_metrics.items() %}
+      <div class="model-card-premium" data-aos="fade-up">
+        <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+          <h3 class="mb-0">{{ model_name }}</h3>
+          {% if metrics.r2 >= 0.8 %}
+            <span class="metric-pill good"><i class="fa-solid fa-circle-check"></i> Excellent</span>
+          {% elif metrics.r2 >= 0.6 %}
+            <span class="metric-pill mid"><i class="fa-solid fa-circle-half-stroke"></i> Good</span>
+          {% else %}
+            <span class="metric-pill bad"><i class="fa-solid fa-triangle-exclamation"></i> Needs Review</span>
+          {% endif %}
+        </div>
+
+        <div class="grid-auto">
+          <div class="glass p-4">
+            <p class="metric-label">MAE</p>
+            <p class="metric-value">{{ "%.4f"|format(metrics.mae) }}</p>
+          </div>
+          <div class="glass p-4">
+            <p class="metric-label">RMSE</p>
+            <p class="metric-value">{{ "%.4f"|format(metrics.rmse) }}</p>
+          </div>
+          <div class="glass p-4">
+            <p class="metric-label">R²</p>
+            <p class="metric-value">{{ "%.4f"|format(metrics.r2) }}</p>
+          </div>
+          <div class="glass p-4">
+            <p class="metric-label">Accuracy</p>
+            <p class="metric-value">{{ "%.2f"|format(metrics.r2 * 100) }}%</p>
+          </div>
+        </div>
+
+        <div class="mt-3">
+          <div class="progress-bar-premium">
+            <div class="progress-fill-premium" style="width: {{ (metrics.r2 * 100) if metrics.r2 > 0 else 0 }}%;"></div>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="chart-container-premium chart-shell mb-4" data-aos="fade-up">
+      <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+        <div>
+          <span class="section-kicker mb-2">
+            <i class="fa-solid fa-ruler-combined"></i>
+            Metrics Comparison
+          </span>
+          <h3 class="mb-1">MAE dan RMSE per model</h3>
+        </div>
+      </div>
+      <canvas id="testMetricsChart" height="150"></canvas>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-12 col-xl-7" data-aos="fade-up">
+        <div class="chart-container-premium chart-shell">
+          <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+            <div>
+              <span class="section-kicker mb-2">
+                <i class="fa-solid fa-chart-column"></i>
+                Feature Importance
+              </span>
+              <h3 class="mb-1">Kontribusi fitur</h3>
+            </div>
+          </div>
+          <canvas id="testFeatureChart" height="200"></canvas>
+        </div>
+      </div>
+
+      <div class="col-12 col-xl-5" data-aos="fade-left">
+        <div class="glass-strong p-4 h-100">
+          <span class="section-kicker mb-2">
+            <i class="fa-solid fa-circle-info"></i>
+            Key Findings
+          </span>
+          <h3 class="mb-3">Insight model</h3>
+          <div class="d-grid gap-3">
+            <div class="glass p-4">
+              <div class="d-flex align-items-start gap-3">
+                <div class="stat-icon-wrapper" style="width: 46px; height: 46px; margin-bottom: 0;">
+                  <i class="fa-solid fa-1"></i>
+                </div>
+                <div>
+                  <h4 class="mb-1">Linear Regression terbaik</h4>
+                  <p class="mb-0 text-muted-2">Model ini menunjukkan R² tertinggi dengan MAE paling rendah.</p>
+                </div>
+              </div>
+            </div>
+            <div class="glass p-4">
+              <div class="d-flex align-items-start gap-3">
+                <div class="stat-icon-wrapper" style="width: 46px; height: 46px; margin-bottom: 0;">
+                  <i class="fa-solid fa-2"></i>
+                </div>
+                <div>
+                  <h4 class="mb-1">TPT Agustus kunci</h4>
+                  <p class="mb-0 text-muted-2">Fitur ini memiliki kontribusi terbesar terhadap prediksi.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+  window.chartData = {
+    featureImportance: {{ feature_importance | tojson }},
+    metrics: {{ all_metrics | tojson }},
+    models: ["Linear Regression", "ANN", "RNN/LSTM", "Backpropagation"]
+  };
+
+  document.addEventListener('DOMContentLoaded', function() {
+    if (!window.Chart || !window.chartData) return;
+
+    const textColor = getComputedStyle(document.documentElement).getPropertyValue('--text-2').trim() || '#cbd5e1';
+    const skyColor = '#38bdf8';
+    const violetColor = '#8b5cf6';
+
+    const metricsCtx = document.getElementById('testMetricsChart');
+    if (metricsCtx) {
+      const models = Object.keys(chartData.metrics);
+      const mae = models.map(m => chartData.metrics[m].mae);
+      const rmse = models.map(m => chartData.metrics[m].rmse);
+
+      new Chart(metricsCtx, {
+        type: 'bar',
+        data: {
+          labels: models,
+          datasets: [
+            { label: 'MAE', data: mae, backgroundColor: skyColor },
+            { label: 'RMSE', data: rmse, backgroundColor: violetColor }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { labels: { color: textColor } } },
+          scales: {
+            x: { ticks: { color: textColor }, grid: { display: false } },
+            y: { beginAtZero: true, ticks: { color: textColor }, grid: { color: 'rgba(148, 163, 184, 0.12)' } }
+          }
+        }
+      });
+    }
+
+    const featureCtx = document.getElementById('testFeatureChart');
+    if (featureCtx && chartData.featureImportance) {
+      const entries = Object.entries(chartData.featureImportance);
+      const labels = entries.map(([name]) => name);
+      const values = entries.map(([, value]) => value);
+
+      new Chart(featureCtx, {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Importance',
+            data: values,
+            backgroundColor: Array(labels.length).fill(0).map((_, i) => 
+              ['rgba(56, 189, 248, 0.9)', 'rgba(139, 92, 246, 0.9)', 'rgba(6, 182, 212, 0.9)', 
+               'rgba(16, 185, 129, 0.9)', 'rgba(245, 158, 11, 0.9)', 'rgba(239, 68, 68, 0.9)'][i % 6]
+            ),
+            borderRadius: 10
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { beginAtZero: true, ticks: { color: textColor }, grid: { color: 'rgba(148, 163, 184, 0.12)' } },
+            y: { ticks: { color: textColor }, grid: { display: false } }
+          }
+        }
+      });
+    }
+  });
+</script>
+{% endblock %}

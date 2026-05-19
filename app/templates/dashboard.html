@@ -1,0 +1,411 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - AI Prediction Dashboard{% endblock %}
+
+{% block content %}
+<section class="dashboard-page">
+  <div class="container-fluid" style="max-width: 1440px;">
+    <div class="dashboard-header" data-aos="fade-up">
+      <span class="section-kicker mb-2">
+        <i class="fa-solid fa-chart-column"></i>
+        Analytics Dashboard
+      </span>
+      <h1 class="section-title mb-2">Dashboard Analitik Prediksi Pengangguran</h1>
+      <p class="mb-0 text-muted-2" style="max-width: 760px;">
+        Tampilan admin-style yang menampilkan statistik dataset, evaluasi model, perbandingan prediksi, dan visualisasi interaktif untuk seluruh pipeline AI.
+      </p>
+    </div>
+
+    <div class="dashboard-layout">
+      <aside class="dashboard-sidebar glass" data-aos="fade-right">
+        <h3 class="sidebar-title">
+          <i class="fa-solid fa-squares-binary me-2"></i>
+          Menu Analitik
+        </h3>
+
+        <div class="sidebar-link active" data-tab="overview">
+          <span><i class="fa-solid fa-chart-pie me-2"></i> Overview</span>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+        <div class="sidebar-link" data-tab="prediction">
+          <span><i class="fa-solid fa-wand-magic-sparkles me-2"></i> Prediction Lab</span>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+        <div class="sidebar-link" data-tab="models">
+          <span><i class="fa-solid fa-robot me-2"></i> Model Evaluation</span>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+        <div class="sidebar-link" data-tab="visualization">
+          <span><i class="fa-solid fa-chart-line me-2"></i> Visualization</span>
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+      </aside>
+
+      <div class="dashboard-content">
+        <section class="tab-content active" id="overview-tab">
+          <div class="grid-wide mb-4">
+            <div class="stat-card-premium" data-aos="fade-up">
+              <div class="stat-icon-wrapper"><i class="fa-solid fa-database"></i></div>
+              <p class="stat-label">Total Rows</p>
+              <p class="stat-value"><span data-counter="{{ dataset_stats.total_rows }}" data-decimals="0">0</span></p>
+            </div>
+            <div class="stat-card-premium" data-aos="fade-up" data-aos-delay="80">
+              <div class="stat-icon-wrapper"><i class="fa-solid fa-layer-group"></i></div>
+              <p class="stat-label">Feature Columns</p>
+              <p class="stat-value"><span data-counter="{{ dataset_stats.feature_count }}" data-decimals="0">0</span></p>
+            </div>
+            <div class="stat-card-premium" data-aos="fade-up" data-aos-delay="160">
+              <div class="stat-icon-wrapper"><i class="fa-solid fa-sliders"></i></div>
+              <p class="stat-label">Model Coverage</p>
+              <p class="stat-value"><span data-counter="4" data-decimals="0">0</span></p>
+            </div>
+            <div class="stat-card-premium" data-aos="fade-up" data-aos-delay="240">
+              <div class="stat-icon-wrapper"><i class="fa-solid fa-circle-check"></i></div>
+              <p class="stat-label">Silhouette Score</p>
+              <p class="stat-value"><span data-counter="{{ silhouette }}" data-decimals="3">0.000</span></p>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-12 col-xl-7" data-aos="fade-up">
+              <div class="chart-container-premium chart-shell">
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+                  <div>
+                    <span class="section-kicker mb-2">
+                      <i class="fa-solid fa-chart-column"></i>
+                      Dataset Stats
+                    </span>
+                    <h3 class="mb-1">Statistik Target Pengangguran</h3>
+                  </div>
+                </div>
+
+                <div class="grid-auto">
+                  <div class="glass p-4">
+                    <p class="stat-label">Mean</p>
+                    <p class="metric-value">{{ "%.2f"|format(dataset_stats.target_mean) }}%</p>
+                  </div>
+                  <div class="glass p-4">
+                    <p class="stat-label">Median</p>
+                    <p class="metric-value">{{ "%.2f"|format(dataset_stats.target_median) }}%</p>
+                  </div>
+                  <div class="glass p-4">
+                    <p class="stat-label">Mode</p>
+                    <p class="metric-value">{% if dataset_stats.target_mode is number %}{{ "%.2f"|format(dataset_stats.target_mode) }}%{% else %}-{% endif %}</p>
+                  </div>
+                  <div class="glass p-4">
+                    <p class="stat-label">Std Dev</p>
+                    <p class="metric-value">{{ "%.2f"|format(dataset_stats.target_std) }}%</p>
+                  </div>
+                </div>
+
+                <div class="mt-4">
+                  <div class="progress-bar-premium">
+                    <div class="progress-fill-premium" style="width: {{ (dataset_stats.target_mean / dataset_stats.target_max * 100) if dataset_stats.target_max else 0 }}%"></div>
+                  </div>
+                  <p class="mt-2 mb-0 text-muted-2">Rata-rata target dibandingkan nilai maksimum dalam dataset.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-xl-5" data-aos="fade-left">
+              <div class="chart-container-premium chart-shell h-100">
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+                  <div>
+                    <span class="section-kicker mb-2">
+                      <i class="fa-solid fa-brain"></i>
+                      Model Summary
+                    </span>
+                    <h3 class="mb-1">Performa model inti</h3>
+                  </div>
+                </div>
+
+                <div class="d-grid gap-3">
+                  {% for model_name, metrics in all_metrics.items() %}
+                  <div class="glass p-4">
+                    <div class="d-flex align-items-center justify-content-between gap-3 mb-2">
+                      <h4 class="mb-0">{{ model_name }}</h4>
+                      {% if metrics.r2 >= 0.8 %}
+                        <span class="metric-pill good"><i class="fa-solid fa-circle-check"></i> Excellent</span>
+                      {% elif metrics.r2 >= 0.6 %}
+                        <span class="metric-pill mid"><i class="fa-solid fa-circle-exclamation"></i> Good</span>
+                      {% else %}
+                        <span class="metric-pill bad"><i class="fa-solid fa-triangle-exclamation"></i> Needs Review</span>
+                      {% endif %}
+                    </div>
+                    <div class="d-grid gap-2">
+                      <div class="d-flex justify-content-between">
+                        <span class="text-muted-2">R² Score</span>
+                        <span class="fw-bold">{{ "%.4f"|format(metrics.r2) }}</span>
+                      </div>
+                      <div class="d-flex justify-content-between">
+                        <span class="text-muted-2">MAE</span>
+                        <span class="fw-bold">{{ "%.4f"|format(metrics.mae) }}</span>
+                      </div>
+                      <div class="d-flex justify-content-between">
+                        <span class="text-muted-2">RMSE</span>
+                        <span class="fw-bold">{{ "%.4f"|format(metrics.rmse) }}</span>
+                      </div>
+                    </div>
+                  </div>
+                  {% endfor %}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4" data-aos="fade-up">
+            <div class="chart-container-premium chart-shell">
+              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+                <div>
+                  <span class="section-kicker mb-2">
+                    <i class="fa-solid fa-list-check"></i>
+                    Feature Priority
+                  </span>
+                  <h3 class="mb-1">Kontribusi fitur dari linear regression</h3>
+                </div>
+              </div>
+              <canvas id="featureImportanceChart" height="120"></canvas>
+            </div>
+          </div>
+
+          <div class="mt-4" data-aos="fade-up">
+            <div class="chart-container-premium chart-shell">
+              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+                <div>
+                  <span class="section-kicker mb-2">
+                    <i class="fa-solid fa-chart-simple"></i>
+                    Distribution
+                  </span>
+                  <h3 class="mb-1">Distribusi target unemployment</h3>
+                </div>
+              </div>
+              <canvas id="distributionChart" height="120"></canvas>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-content" id="prediction-tab">
+          <div class="row g-4 align-items-start">
+            <div class="col-12 col-xl-7">
+              <div class="prediction-form-premium" data-aos="fade-up">
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-4">
+                  <div>
+                    <span class="section-kicker mb-2">
+                      <i class="fa-solid fa-wand-magic-sparkles"></i>
+                      Prediction Lab
+                    </span>
+                    <h3 class="mb-1">Input 7 fitur untuk prediksi cepat</h3>
+                    <p class="mb-0 text-muted-2">Gunakan form premium ini untuk menguji skenario ekonomi secara langsung.</p>
+                  </div>
+                </div>
+
+                <form id="dashboardPredictionForm" data-loading="true" class="form-grid">
+                  <div class="form-group-premium">
+                    <label for="tpt_februari" class="form-label-premium">TPT Februari <span class="label-hint">(% turun terbuka)</span></label>
+                    <input id="tpt_februari" name="tpt_februari" type="number" step="0.01" min="0" max="100" class="form-input-premium" placeholder="Contoh: 5.52" required>
+                    <div class="form-help">Masukkan nilai persentase TPT bulan Februari.</div>
+                  </div>
+
+                  <div class="form-group-premium">
+                    <label for="tpt_agustus" class="form-label-premium">TPT Agustus <span class="label-hint">(% turun terbuka)</span></label>
+                    <input id="tpt_agustus" name="tpt_agustus" type="number" step="0.01" min="0" max="100" class="form-input-premium" placeholder="Contoh: 5.78" required>
+                    <div class="form-help">Masukkan nilai persentase TPT bulan Agustus.</div>
+                  </div>
+
+                  <div class="form-group-premium">
+                    <label for="tpak_februari" class="form-label-premium">TPAK Februari <span class="label-hint">(% partisipasi)</span></label>
+                    <input id="tpak_februari" name="tpak_februari" type="number" step="0.01" min="0" max="100" class="form-input-premium" placeholder="Contoh: 67.30" required>
+                    <div class="form-help">Tingkat Partisipasi Angkatan Kerja bulan Februari.</div>
+                  </div>
+
+                  <div class="form-group-premium">
+                    <label for="tpak_agustus" class="form-label-premium">TPAK Agustus <span class="label-hint">(% partisipasi)</span></label>
+                    <input id="tpak_agustus" name="tpak_agustus" type="number" step="0.01" min="0" max="100" class="form-input-premium" placeholder="Contoh: 68.10" required>
+                    <div class="form-help">Tingkat Partisipasi Angkatan Kerja bulan Agustus.</div>
+                  </div>
+
+                  <div class="form-group-premium">
+                    <label for="tahun" class="form-label-premium">Tahun <span class="label-hint">(1986–2025)</span></label>
+                    <input id="tahun" name="tahun" type="number" step="1" min="1986" max="2025" class="form-input-premium" placeholder="Contoh: 2024" required>
+                    <div class="form-help">Tahun observasi yang akan diprediksi.</div>
+                  </div>
+
+                  <div class="form-group-premium">
+                    <label for="ipm" class="form-label-premium">IPM <span class="label-hint">(Indeks Pembangunan Manusia)</span></label>
+                    <input id="ipm" name="ipm" type="number" step="0.01" min="0" max="100" class="form-input-premium" placeholder="Contoh: 73.12" required>
+                    <div class="form-help">Indeks pembangunan manusia skala 0–100.</div>
+                  </div>
+
+                  <div class="form-group-premium">
+                    <label for="lama_sekolah" class="form-label-premium">Rata-rata Lama Sekolah <span class="label-hint">(tahun)</span></label>
+                    <input id="lama_sekolah" name="lama_sekolah" type="number" step="0.01" min="0" max="20" class="form-input-premium" placeholder="Contoh: 8.95" required>
+                    <div class="form-help">Rata-rata lama sekolah dalam satuan tahun.</div>
+                  </div>
+
+                  <div class="form-group-premium d-flex align-items-end">
+                    <button type="submit" class="btn-ai btn-ai-primary w-100">
+                      <i class="fa-solid fa-sparkles"></i>
+                      Jalankan Prediksi
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <div class="col-12 col-xl-5">
+              <div class="prediction-result-premium" data-aos="fade-left">
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+                  <div>
+                    <span class="section-kicker mb-2">
+                      <i class="fa-solid fa-chart-pie"></i>
+                      Result Panel
+                    </span>
+                    <h3 class="mb-1">Hasil prediksi akan tampil di sini</h3>
+                    <p class="mb-0 text-muted-2">Tambahkan request AJAX dari halaman ini atau gunakan halaman Predict khusus.</p>
+                  </div>
+                </div>
+
+                <div class="result-banner mb-3">
+                  <p class="stat-label mb-1">Consensus Prediction</p>
+                  <div class="result-value-large">-</div>
+                  <div class="result-chip"><i class="fa-solid fa-circle-info"></i> Menunggu input data</div>
+                  <div class="progress-bar-premium">
+                    <div class="progress-fill-premium" style="width: 0%;"></div>
+                  </div>
+                </div>
+
+                <div class="grid-auto">
+                  <div class="glass p-4">
+                    <p class="metric-label">Confidence</p>
+                    <p class="metric-value">-</p>
+                  </div>
+                  <div class="glass p-4">
+                    <p class="metric-label">Risk Level</p>
+                    <p class="metric-value">-</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-content" id="models-tab">
+          <div class="grid-wide mb-4">
+            {% for model_name, metrics in all_metrics.items() %}
+            <div class="model-card-premium" data-aos="fade-up">
+              <div class="d-flex align-items-center justify-content-between gap-2 mb-3">
+                <h3 class="mb-0">{{ model_name }}</h3>
+                {% if metrics.r2 >= 0.8 %}
+                  <span class="metric-pill good"><i class="fa-solid fa-circle-check"></i> Strong</span>
+                {% elif metrics.r2 >= 0.6 %}
+                  <span class="metric-pill mid"><i class="fa-solid fa-circle-half-stroke"></i> Stable</span>
+                {% else %}
+                  <span class="metric-pill bad"><i class="fa-solid fa-triangle-exclamation"></i> Weak</span>
+                {% endif %}
+              </div>
+
+              <div class="grid-auto">
+                <div class="glass p-4">
+                  <p class="metric-label">MAE</p>
+                  <p class="metric-value">{{ "%.4f"|format(metrics.mae) }}</p>
+                </div>
+                <div class="glass p-4">
+                  <p class="metric-label">RMSE</p>
+                  <p class="metric-value">{{ "%.4f"|format(metrics.rmse) }}</p>
+                </div>
+                <div class="glass p-4">
+                  <p class="metric-label">R²</p>
+                  <p class="metric-value">{{ "%.4f"|format(metrics.r2) }}</p>
+                </div>
+                <div class="glass p-4">
+                  <p class="metric-label">Accuracy</p>
+                  <p class="metric-value">{{ "%.2f"|format(metrics.r2 * 100) }}%</p>
+                </div>
+              </div>
+
+              <div class="mt-3">
+                <div class="progress-bar-premium">
+                  <div class="progress-fill-premium" style="width: {{ (metrics.r2 * 100) if metrics.r2 > 0 else 0 }}%;"></div>
+                </div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+
+          <div class="grid-wide">
+            <div class="chart-container-premium chart-shell" data-aos="fade-up">
+              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+                <div>
+                  <span class="section-kicker mb-2">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    Comparison
+                  </span>
+                  <h3 class="mb-1">MAE dan RMSE per model</h3>
+                </div>
+              </div>
+              <canvas id="metricsComparisonChart" height="150"></canvas>
+            </div>
+
+            <div class="chart-container-premium chart-shell" data-aos="fade-up" data-aos-delay="80">
+              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+                <div>
+                  <span class="section-kicker mb-2">
+                    <i class="fa-solid fa-bullseye"></i>
+                    Ranking
+                  </span>
+                  <h3 class="mb-1">R² score by model</h3>
+                </div>
+              </div>
+              <canvas id="r2ComparisonChart" height="150"></canvas>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-content" id="visualization-tab">
+          <div class="chart-container-premium chart-shell mb-4" data-aos="fade-up">
+            <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+              <div>
+                <span class="section-kicker mb-2">
+                  <i class="fa-solid fa-chart-scatter"></i>
+                  Scatter
+                </span>
+                <h3 class="mb-1">Actual vs predicted</h3>
+              </div>
+            </div>
+            <div id="actualVsPredictedPlot" style="min-height: 420px;"></div>
+          </div>
+
+          <div class="chart-container-premium chart-shell" data-aos="fade-up">
+            <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-3">
+              <div>
+                <span class="section-kicker mb-2">
+                  <i class="fa-solid fa-wave-square"></i>
+                  Residuals
+                </span>
+                <h3 class="mb-1">Residual plot</h3>
+              </div>
+            </div>
+            <canvas id="residualChart" height="150"></canvas>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+  window.chartData = {
+    actual: {{ y_test | tojson }},
+    linear: {{ linear_pred | tojson }},
+    ann: {{ ann_pred | tojson }},
+    rnn: {{ rnn_pred | tojson }},
+    backprop: {{ backprop_pred | tojson }},
+    featureImportance: {{ feature_importance | tojson }},
+    metrics: {{ all_metrics | tojson }},
+    models: ["Linear Regression", "ANN", "RNN/LSTM", "Backpropagation"],
+    featureNames: {{ feature_names | tojson }}
+  };
+</script>
+{% endblock %}

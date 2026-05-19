@@ -1,0 +1,182 @@
+{% extends "base.html" %}
+{% block title %}EDA - Analisis Data{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h2><i class="fas fa-microscope"></i> Exploratory Data Analysis</h2>
+    <p>Analisis mendalam terhadap dataset pengangguran Indonesia</p>
+</div>
+
+<div class="row g-3">
+    <div class="col-lg-8">
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-chart-bar"></i> Statistik Deskriptif Dataset</h5>
+                <div id="statsContainer">
+                    <div class="text-center py-3">
+                        <div class="spinner-border text-primary" role="status"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4">
+        <div class="card mb-3">
+            <div class="card-body">
+                <h6 class="card-title"><i class="fas fa-bullseye"></i> Distribusi Target</h6>
+                <canvas id="targetDistChart" height="150"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-3">
+    <div class="col-lg-6">
+        <div class="card">
+            <div class="card-body">
+                <h6 class="card-title"><i class="fas fa-fire"></i> Correlation Heatmap</h6>
+                <canvas id="correlationChart" height="200"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card">
+            <div class="card-body">
+                <h6 class="card-title"><i class="fas fa-tasks"></i> Feature Importance</h6>
+                <canvas id="featureImportanceChart" height="200"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card mt-3">
+    <div class="card-body">
+        <h5 class="card-title"><i class="fas fa-exclamation-triangle"></i> Missing Values Analysis</h5>
+        <div id="missingValuesContainer">
+            <div class="text-center py-3">
+                <div class="spinner-border text-primary" role="status"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+let targetDistChart, correlationChart, featureImportanceChart;
+
+async function loadEDAData() {
+    try {
+        showLoading();
+        const response = await fetch('/api/eda-summary');
+        const result = await response.json();
+        
+        if (result.success) {
+            const data = result.data;
+            const stats = data.dataset_stats;
+            
+            let statsHTML = `
+                <div class="row">
+                    <div class="col-md-3"><strong>Jumlah Sampel:</strong> ${stats.n_samples}</div>
+                    <div class="col-md-3"><strong>Jumlah Fitur:</strong> ${stats.n_features}</div>
+                    <div class="col-md-3"><strong>Target Mean:</strong> ${stats.target_mean?.toFixed(2)}</div>
+                    <div class="col-md-3"><strong>Target Std:</strong> ${stats.target_std?.toFixed(2)}</div>
+                </div>
+            `;
+            document.getElementById('statsContainer').innerHTML = statsHTML;
+            
+            const dist = data.distribution;
+            if (dist) {
+                const distCtx = document.getElementById('targetDistChart').getContext('2d');
+                if (targetDistChart) targetDistChart.destroy();
+                targetDistChart = new Chart(distCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['Min', 'Q25', 'Mean', 'Median', 'Q75', 'Max'],
+                        datasets: [{
+                            label: 'Unemployment Rate',
+                            data: [dist.min, dist.q25, dist.mean, dist.median, dist.q75, dist.max],
+                            backgroundColor: 'rgba(59, 130, 246, 0.6)'
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { display: false } }
+                    }
+                });
+            }
+            
+            const corr = data.correlation;
+            if (corr && corr.correlations) {
+                const corrCtx = document.getElementById('correlationChart').getContext('2d');
+                if (correlationChart) correlationChart.destroy();
+                
+                const targetIdx = corr.columns.indexOf('unemployment_rate');
+                const featureNames = corr.columns.filter(col => col !== 'unemployment_rate');
+                const targetCorrs = corr.correlations[targetIdx].filter((_, i) => corr.columns[i] !== 'unemployment_rate');
+                
+                correlationChart = new Chart(corrCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: featureNames,
+                        datasets: [{
+                            label: 'Korelasi dengan Target',
+                            data: targetCorrs.map(v => isNaN(v) ? 0 : v),
+                            backgroundColor: 'rgba(16, 185, 129, 0.6)'
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        indexAxis: 'y',
+                        plugins: { legend: { display: false } }
+                    }
+                });
+            }
+            
+            const importance = data.feature_importance;
+            if (importance) {
+                const sorted = Object.entries(importance)
+                    .filter(([_, v]) => !isNaN(v))
+                    .sort((a, b) => b[1] - a[1]);
+                
+                if (sorted.length > 0) {
+                    const featCtx = document.getElementById('featureImportanceChart').getContext('2d');
+                    if (featureImportanceChart) featureImportanceChart.destroy();
+                    featureImportanceChart = new Chart(featCtx, {
+                        type: 'bar',
+                        data: {
+                            labels: sorted.map(s => s[0]),
+                            datasets: [{
+                                label: 'Importance (Correlation)',
+                                data: sorted.map(s => s[1]),
+                                backgroundColor: 'rgba(245, 158, 11, 0.6)'
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            indexAxis: 'y',
+                            plugins: { legend: { display: false } }
+                        }
+                    });
+                }
+            }
+            
+            const missing = data.missing_values;
+            let missingHTML = '<div class="row">';
+            for (const [col, count] of Object.entries(missing)) {
+                missingHTML += `<div class="col-md-3 mb-2"><span class="badge bg-${count > 0 ? 'warning' : 'success'}">${col}: ${count}</span></div>`;
+            }
+            missingHTML += '</div>';
+            document.getElementById('missingValuesContainer').innerHTML = missingHTML;
+        }
+    } catch (err) {
+        console.error('EDA Error:', err);
+    } finally {
+        hideLoading();
+    }
+}
+
+document.addEventListener('DOMContentLoaded', loadEDAData);
+</script>
+{% endblock %}

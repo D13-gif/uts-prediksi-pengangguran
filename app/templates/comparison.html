@@ -1,0 +1,373 @@
+{% extends "base.html" %}
+{% block title %}Perbandingan Model{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h2><i class="fas fa-chart-bar"></i> Perbandingan Performa Model</h2>
+    <p>Evaluasi dan perbandingan 5 algoritma machine learning untuk prediksi pengangguran</p>
+</div>
+
+<div class="row mb-4 g-3">
+    <div class="col-md-6 col-lg-3">
+        <div class="metric-box">
+            <div class="metric-label">Total Algoritma</div>
+            <div class="metric-value">5</div>
+        </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+        <div class="metric-box" style="background: linear-gradient(135deg, #10b981, #059669);">
+            <div class="metric-label">Status</div>
+            <div class="metric-value">✅ Aktif</div>
+        </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+        <div class="metric-box" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+            <div class="metric-label">Metrik Evaluasi</div>
+            <div class="metric-value">4</div>
+        </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+        <div class="metric-box" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);">
+            <div class="metric-label">Akurasi</div>
+            <div class="metric-value">Tinggi</div>
+        </div>
+    </div>
+</div>
+
+<div class="card mb-4">
+    <div class="card-body">
+        <h5 class="card-title"><i class="fas fa-table"></i> Tabel Perbandingan Metrik</h5>
+        <div class="table-responsive">
+            <table class="table table-hover table-sm">
+                <thead class="table-light">
+                    <tr>
+                        <th>Algoritma</th>
+                        <th>MAE</th>
+                        <th>RMSE</th>
+                        <th>R²</th>
+                        <th>MAPE (%)</th>
+                    </tr>
+                </thead>
+                <tbody id="metricsTable">
+                    <tr>
+                        <td colspan="5" class="text-center">
+                            <div class="spinner-border spinner-border-sm text-primary" role="status"></div>
+                            <span class="ms-2">Memuat data...</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="row g-3">
+    <div class="col-lg-4 col-md-6">
+        <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h6 class="card-title"><i class="fas fa-chart-bar"></i> Perbandingan MAE</h6>
+                <div class="chart-container flex-grow-1">
+                    <canvas id="maeChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4 col-md-6">
+        <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h6 class="card-title"><i class="fas fa-chart-bar"></i> Perbandingan RMSE</h6>
+                <div class="chart-container flex-grow-1">
+                    <canvas id="rmseChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4 col-md-6">
+        <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h6 class="card-title"><i class="fas fa-chart-bar"></i> Perbandingan R²</h6>
+                <div class="chart-container flex-grow-1">
+                    <canvas id="r2Chart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-3 mt-2">
+    <div class="col-lg-6">
+        <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h6 class="card-title"><i class="fas fa-chart-line"></i> Training Loss - ANN</h6>
+                <div class="chart-container flex-grow-1">
+                    <canvas id="annLossChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h6 class="card-title"><i class="fas fa-chart-line"></i> Training Loss - RNN/LSTM</h6>
+                <div class="chart-container flex-grow-1">
+                    <canvas id="rnnLossChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-3 mt-2">
+    <div class="col-lg-6">
+        <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h6 class="card-title"><i class="fas fa-circle"></i> Visualisasi K-Means Cluster</h6>
+                <div class="chart-container flex-grow-1">
+                    <canvas id="kmeansChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card h-100">
+            <div class="card-body">
+                <h6 class="card-title"><i class="fas fa-info-circle"></i> Deskripsi Metrik</h6>
+                <small>
+                    <p><strong>MAE (Mean Absolute Error):</strong> Rata-rata dari nilai absolut kesalahan prediksi. Semakin kecil, semakin baik.</p>
+                    <p><strong>RMSE (Root Mean Squared Error):</strong> Akar dari rata-rata kuadrat kesalahan. Lebih sensitif terhadap outlier.</p>
+                    <p><strong>R² (Coefficient of Determination):</strong> Proporsi variansi yang dijelaskan model. Nilai 1 = prediksi sempurna.</p>
+                    <p><strong>MAPE (Mean Absolute Percentage Error):</strong> Persentase rata-rata kesalahan. Cocok untuk perbandingan akurasi.</p>
+                </small>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.chart-container {
+    position: relative;
+    height: 200px;
+    width: 100%;
+}
+</style>
+
+<script>
+let maeChart, rmseChart, r2Chart, annLossChart, rnnLossChart, kmeansChart;
+
+async function loadModelComparison() {
+    try {
+        showLoading();
+        const response = await fetch('/api/model-comparison');
+        const data = await response.json();
+        
+        if (data.success) {
+            const models = data.data.models;
+            const regressionModels = models.filter(m => m.type === 'regression');
+            const modelNames = regressionModels.map(m => m.name);
+            
+            let tableHTML = '';
+            regressionModels.forEach(model => {
+                tableHTML += `<tr>
+                    <td><strong>${model.name}</strong></td>
+                    <td>${model.mae ? model.mae.toFixed(4) : 'N/A'}</td>
+                    <td>${model.rmse ? model.rmse.toFixed(4) : 'N/A'}</td>
+                    <td>${model.r2 ? model.r2.toFixed(4) : 'N/A'}</td>
+                    <td>${model.mape ? model.mape.toFixed(2) + '%' : 'N/A'}</td>
+                </tr>`;
+            });
+            document.getElementById('metricsTable').innerHTML = tableHTML;
+            
+            const chartOptions = (isR2 = false) => ({
+                responsive: true,
+                maintainAspectRatio: false,
+                indexAxis: 'x',
+                plugins: { legend: { display: false } },
+                scales: { y: { beginAtZero: true, max: isR2 ? 1 : undefined } }
+            });
+            
+            const maeCtx = document.getElementById('maeChart').getContext('2d');
+            if (maeChart) maeChart.destroy();
+            maeChart = new Chart(maeCtx, {
+                type: 'bar',
+                data: {
+                    labels: modelNames,
+                    datasets: [{
+                        label: 'MAE',
+                        data: regressionModels.map(m => Math.abs(m.mae || 0)),
+                        backgroundColor: 'rgba(59, 130, 246, 0.8)',
+                        borderColor: 'rgba(59, 130, 246, 1)',
+                        borderWidth: 1
+                    }]
+                },
+                options: chartOptions(false)
+            });
+            
+            const rmseCtx = document.getElementById('rmseChart').getContext('2d');
+            if (rmseChart) rmseChart.destroy();
+            rmseChart = new Chart(rmseCtx, {
+                type: 'bar',
+                data: {
+                    labels: modelNames,
+                    datasets: [{
+                        label: 'RMSE',
+                        data: regressionModels.map(m => Math.abs(m.rmse || 0)),
+                        backgroundColor: 'rgba(16, 185, 129, 0.8)',
+                        borderColor: 'rgba(16, 185, 129, 1)',
+                        borderWidth: 1
+                    }]
+                },
+                options: chartOptions(false)
+            });
+            
+            const r2Ctx = document.getElementById('r2Chart').getContext('2d');
+            if (r2Chart) r2Chart.destroy();
+            r2Chart = new Chart(r2Ctx, {
+                type: 'bar',
+                data: {
+                    labels: modelNames,
+                    datasets: [{
+                        label: 'R²',
+                        data: regressionModels.map(m => Math.max(0, Math.min(1, m.r2 || 0))),
+                        backgroundColor: 'rgba(245, 158, 11, 0.8)',
+                        borderColor: 'rgba(245, 158, 11, 1)',
+                        borderWidth: 1
+                    }]
+                },
+                options: chartOptions(true)
+            });
+        }
+    } catch (err) {
+        console.error('Error loading model comparison:', err);
+        document.getElementById('metricsTable').innerHTML = `<tr><td colspan="5" class="text-danger">Error: ${err.message}</td></tr>`;
+    } finally {
+        hideLoading();
+    }
+}
+
+async function loadLossCurves() {
+    try {
+        const [annResponse, rnnResponse] = await Promise.all([
+            fetch('/api/loss-ann'),
+            fetch('/api/loss-rnn')
+        ]);
+        const annData = await annResponse.json();
+        const rnnData = await rnnResponse.json();
+        
+        if (annData.success && annData.data.train_loss.length > 0) {
+            const epochs = Array.from({length: annData.data.train_loss.length}, (_, i) => i + 1);
+            const annCtx = document.getElementById('annLossChart').getContext('2d');
+            if (annLossChart) annLossChart.destroy();
+            annLossChart = new Chart(annCtx, {
+                type: 'line',
+                data: {
+                    labels: epochs,
+                    datasets: [{
+                        label: 'Training Loss',
+                        data: annData.data.train_loss,
+                        borderColor: 'rgba(59, 130, 246, 1)',
+                        tension: 0.3,
+                        fill: false
+                    }, {
+                        label: 'Validation Loss',
+                        data: annData.data.val_loss,
+                        borderColor: 'rgba(239, 68, 68, 1)',
+                        borderDash: [5, 5],
+                        tension: 0.3,
+                        fill: false
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { position: 'bottom' } },
+                    scales: { y: { beginAtZero: true } }
+                }
+            });
+        }
+        
+        if (rnnData.success && rnnData.data.train_loss.length > 0) {
+            const epochs = Array.from({length: rnnData.data.train_loss.length}, (_, i) => i + 1);
+            const rnnCtx = document.getElementById('rnnLossChart').getContext('2d');
+            if (rnnLossChart) rnnLossChart.destroy();
+            rnnLossChart = new Chart(rnnCtx, {
+                type: 'line',
+                data: {
+                    labels: epochs,
+                    datasets: [{
+                        label: 'Training Loss',
+                        data: rnnData.data.train_loss,
+                        borderColor: 'rgba(139, 92, 246, 1)',
+                        tension: 0.3,
+                        fill: false
+                    }, {
+                        label: 'Validation Loss',
+                        data: rnnData.data.val_loss,
+                        borderColor: 'rgba(236, 72, 153, 1)',
+                        borderDash: [5, 5],
+                        tension: 0.3,
+                        fill: false
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { position: 'bottom' } },
+                    scales: { y: { beginAtZero: true } }
+                }
+            });
+        }
+    } catch (err) {
+        console.error('Error loading loss curves:', err);
+    }
+}
+
+async function loadKMeans() {
+    try {
+        const response = await fetch('/api/kmeans-cluster');
+        const data = await response.json();
+        
+        if (data.success && data.data.test_clusters) {
+            const kmeansCtx = document.getElementById('kmeansChart').getContext('2d');
+            if (kmeansChart) kmeansChart.destroy();
+            
+            const clusters = data.data.test_clusters;
+            const clusterCounts = {};
+            clusters.forEach(c => {
+                clusterCounts[c] = (clusterCounts[c] || 0) + 1;
+            });
+            
+            const labels = Object.keys(clusterCounts).map(k => 'Cluster ' + (parseInt(k) + 1));
+            const values = Object.values(clusterCounts);
+            const colors = ['rgba(59, 130, 246, 0.8)', 'rgba(16, 185, 129, 0.8)', 'rgba(245, 158, 11, 0.8)'];
+            
+            kmeansChart = new Chart(kmeansCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        data: values,
+                        backgroundColor: colors.slice(0, values.length),
+                        borderWidth: 2
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom' }
+                    }
+                }
+            });
+        }
+    } catch (err) {
+        console.error('Error loading K-Means:', err);
+    }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    loadModelComparison();
+    loadLossCurves();
+    loadKMeans();
+});
+</script>
+{% endblock %}

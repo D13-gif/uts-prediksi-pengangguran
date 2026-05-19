@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% block title %}Beranda{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1>🎯 Prediksi Tingkat Pengangguran Indonesia</h1>
+    <p>Platform machine learning dengan 5 algoritma untuk analisis pengangguran real-time</p>
+</div>
+
+<div class="row g-4 mb-5">
+    <div class="col-md-6 col-lg-3">
+        <div class="card feature-card">
+            <div class="card-body">
+                <i class="fas fa-line-chart"></i>
+                <h5 class="card-title mt-3">Linear Regression</h5>
+                <p class="card-text text-muted small">Model regresi linier</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+        <div class="card feature-card">
+            <div class="card-body">
+                <i class="fas fa-brain"></i>
+                <h5 class="card-title mt-3">Artificial Neural Network</h5>
+                <p class="card-text text-muted small">Deep learning model</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+        <div class="card feature-card">
+            <div class="card-body">
+                <i class="fas fa-wave-square"></i>
+                <h5 class="card-title mt-3">RNN/LSTM</h5>
+                <p class="card-text text-muted small">Recurrent neural network</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 col-lg-3">
+        <div class="card feature-card">
+            <div class="card-body">
+                <i class="fas fa-object-group"></i>
+                <h5 class="card-title mt-3">K-Means & Backpropagation</h5>
+                <p class="card-text text-muted small">Clustering & neural net</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mb-5">
+    <div class="col-lg-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-calculator"></i> Fitur Prediksi</h5>
+                <ul class="list-unstyled small">
+                    <li><i class="fas fa-check text-success"></i> Input real-time dari user</li>
+                    <li><i class="fas fa-check text-success"></i> Prediksi dari 5 algoritma</li>
+                    <li><i class="fas fa-check text-success"></i> Hasil consensus otomatis</li>
+                    <li><i class="fas fa-check text-success"></i> Confidence score</li>
+                </ul>
+                <a href="/predict" class="btn btn-primary btn-sm mt-3">Mulai Prediksi</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-chart-bar"></i> Perbandingan Model</h5>
+                <ul class="list-unstyled small">
+                    <li><i class="fas fa-check text-success"></i> Perbandingan MAE</li>
+                    <li><i class="fas fa-check text-success"></i> Perbandingan RMSE</li>
+                    <li><i class="fas fa-check text-success"></i> Perbandingan R²</li>
+                    <li><i class="fas fa-check text-success"></i> Visualisasi interaktif</li>
+                </ul>
+                <a href="/comparison" class="btn btn-primary btn-sm mt-3">Lihat Perbandingan</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card bg-light">
+    <div class="card-body text-center">
+        <h5>🚀 Siap Memulai?</h5>
+        <p class="mb-3">Gunakan aplikasi ini untuk memprediksi tingkat pengangguran dengan akurasi tinggi</p>
+        <a href="/predict" class="btn btn-primary">Buat Prediksi Sekarang</a>
+    </div>
+</div>
+{% endblock %}
