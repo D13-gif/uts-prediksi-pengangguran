@@ -29,13 +29,13 @@ def _configure_logging(app):
     app.logger.setLevel(log_level)
 
 def _register_blueprints(app):
-    from app.routes import main_bp
+    from application.routes import main_bp
     app.register_blueprint(main_bp)
 
 def _initialize_services(app):
     try:
-        from app.services.model_service import ModelService
-        from app.services.data_service import DataService
+        from application.services.model_service import ModelService
+        from application.services.data_service import DataService
         
         app.model_service = ModelService()
         app.data_service = DataService()

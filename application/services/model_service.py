@@ -85,7 +85,7 @@ class ModelService:
         else:
             X_test_scaled = X_test
         
-        from app.utils.evaluation import ModelEvaluator
+        from application.utils.evaluation import ModelEvaluator
         
         for name, model in self.models.items():
             if name == 'kmeans':

@@ -199,7 +199,7 @@ def analytics_api():
             X_test_scaled = X_test
         
         all_metrics = {}
-        from app.utils.evaluation import ModelEvaluator
+        from application.utils.evaluation import ModelEvaluator
         
         for model_name, model in model_service.models.items():
             if model_name == 'kmeans':
